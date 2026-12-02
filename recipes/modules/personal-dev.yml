@@ -115,14 +115,10 @@ modules:
   #     - dnf -y upgrade --enablerepo=updates-testing noctalia
 
   # packages from terra
-  - type: dnf
-    repos:
-      files:
-        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
-    install:
-      packages:
-        - terra-release
-        - zed
+  # The base image already ships the terra repo
+  - type: script
+    snippets:
+      - dnf -y install --enablerepo=terra zed
 
   # nautilus-my-computer
   - type: dnf
