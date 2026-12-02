@@ -85,7 +85,6 @@ modules:
         - file-roller          # archive manager (integrates with nautilus)
         - gvfs-mtp             # phones / MTP devices in nautilus
         - gvfs-smb             # SMB network shares in nautilus
-        - gvfs-archive         # browse archives as folders
         - gvfs-gphoto2         # cameras
         # Viewers / utilities
         - loupe                # image viewer
