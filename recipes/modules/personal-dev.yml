@@ -118,7 +118,9 @@ modules:
   # The base image already ships the terra repo
   - type: script
     snippets:
-      - dnf -y install --enablerepo=terra zed
+      - dnf5 -y install --enablerepo=terra zed
+      - dnf5 -y install --enablerepo=terra luciole-nightly
+      - dnf5 -y install --enablerepo=terra luciole-nightly-bash-completion
 
   # nautilus-my-computer
   - type: dnf
